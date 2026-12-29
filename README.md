@@ -101,4 +101,11 @@ Through this project, we learned how to explore a dataset, preprocess data, trai
 ## Note
 
 The predictions are only estimates based on synthetic data. They are not guaranteed delivery times.
+## Application Screenshots
+
+### Test 1 – 5 km Distance
+![Test 1](test_1.png)
+
+### Test 2 – 8 km Distance
+![Test 2](test_2.png)
 
