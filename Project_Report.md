@@ -65,7 +65,15 @@ The models were evaluated using MAE, RMSE and R² Score.
 
 Linear Regression gave the best results among the four models based on the test dataset.
 
-## 7. Application Development
+## 7. Final Testing
+The selected model was retrained on all 4,000 training records.
+
+Results on 1,000 unseen test records
+- MAE: 3.07 minutes
+- RMSE: 3.86minutes
+- R²: 0.95
+
+## 8. Application Development
 
 A simple user interface was developed using Gradio.
 
@@ -80,7 +88,7 @@ The user can enter:
 
 After entering these details, the application displays the predicted delivery time in minutes.
 
-## 8. Testing
+## 9. Testing
 
 The application was tested with different input values.
 
@@ -97,14 +105,21 @@ The predicted delivery time was approximately **44.99 minutes**.
 
 When the distance was increased to 8 km while keeping the other inputs unchanged, the predicted time was approximately **51.60 minutes**.
 
-## 9. Limitations
+## 10. Limitations
 
 - The project uses synthetic data rather than actual food delivery records.
 - Predictions may not represent real-world delivery conditions.
 - Unexpected traffic changes and other real-time factors are not considered.
 - The model should be tested with real-world data before practical deployment.
 
-## 10. Conclusion
+
+## 11. Responsible Use and Privacy
+Estimates are for guidance and are not guaranteed arrival
+times. Real deployments would require privacy review,
+monitoring and validation on real delivery records.
+
+
+## 12. Conclusion
 
 This project helped us understand how Machine Learning can be used for regression problems.
 
