@@ -1,23 +1,38 @@
-# Data Dictionary
+
+# Food Delivery Dataset — Data Dictionary
 
 This file explains the columns used in the Food Delivery Time Prediction dataset.
 
-| Column Name | Description |
-|---|---|
-| order_id | Unique ID for each food order |
-| preparation_time_min | Time taken to prepare the food in minutes |
-| distance_km | Distance to deliver the order in kilometres |
-| traffic | Traffic condition (low, medium or high) |
-| weather | Weather condition (clear, rain or windy) |
-| active_orders_nearby | Number of active orders nearby |
-| order_hour | Hour when the order was placed |
-| delivery_time_min | Total delivery time in minutes (target column) |
 
-## Dataset Details
+**Dataset:** foodt_dataset.csv  
+**Records:** 5,000
 
-- Total records: 5,000
-- Total columns: 8
-- Target column: `delivery_time_min`
-- Problem type: Regression
+## Column Details
 
-**Note:** The dataset is synthetic and is used for learning and project practice.
+| Column | Data Type | Description | Role |
+|---|---|---|---|
+| order_id | Integer | Unique order number | Identifier |
+| preparation_time_min | Decimal | Food preparation duration in minutes | Excluded from prediction |
+| distance_km | Decimal | Delivery distance in kilometres | Input |
+| traffic | Text | Traffic level: low, medium or high | Input |
+| weather | Text | Weather condition: clear, rain or windy | Input |
+| active_orders_nearby | Integer | Number of nearby active orders | Input |
+| order_hour | Integer | Order hour in 24-hour format | Input |
+| delivery_time_min | Decimal | Total delivery duration in minutes | Target |
+
+## Data Quality
+
+- Missing values: 0
+- Duplicate rows: 0
+- Records retained after cleaning: 5,000
+
+## Prediction Assumptions
+
+Inputs should be available when the order is placed.
+
+Preparation time was excluded because its availability at order placement could not be confirmed.
+
+## Limitations
+
+The dataset is synthetic and does not represent a live food delivery network.
+
